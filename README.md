@@ -159,7 +159,7 @@ probabilities = model.predict_proba(X_new)[:, 1]
 ├── final_model.pkl                  # Trained XGBoost model
 ├── Data/
 │   └── train.csv                    # Training dataset
-└── README_InsuranceClaim.md         # This file
+└── README.md         # This file
 ```
 
 ---
