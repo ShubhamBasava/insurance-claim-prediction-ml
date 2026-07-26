@@ -1,0 +1,8 @@
+data/
+models/
+results/
+
+*.zip
+config.py
+utils.py
+PRCP_1010_Insurance_Claim_Prediction.ipynb
